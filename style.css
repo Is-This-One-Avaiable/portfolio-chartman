@@ -61,10 +61,53 @@ a {
     font-size: 2.2rem;
 }
 
+.btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 100%;
+    display:block;
+    height: 100%;
+    width: 100%;
+    background: var(--pink);
+    transition: all 0.2s cubic-bezier(1, 0.68, 0.16, 0.9);
+    z-index: -1;
+}
+
+.btn:hover::after {
+    right: 0;
+}
+
 .btn-text {
     display: inline-block;
     padding: 0.8rem 0.5rem;
     border-bottom: 1px solid var(--pink);
+}
+
+.btn-text::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 100%;
+    display:block;
+    height: 100%;
+    width: 100%;
+    background: var(--pink);
+    transition: all 0.2s cubic-bezier(1, 0.68, 0.16, 0.9);
+    z-index: -1;
+}
+
+.btn-text:hover::after {
+    right: 0;
+}
+
+.btn,
+.btn-text {
+    position: relative;
+    z-index: 1;
+    overflow-x: hidden;
 }
 
 img {
