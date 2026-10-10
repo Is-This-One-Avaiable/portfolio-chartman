@@ -407,3 +407,21 @@ footer {
 .footer-social img {
     height: 40px;
 }
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: var(--gutter-small);
+    right: var(--gutter-small);
+    background: var(--pink);
+    height: 5.5rem;
+    width: 5.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.back-to-top img {
+    height: 40px;
+}
