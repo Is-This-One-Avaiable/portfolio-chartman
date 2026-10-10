@@ -420,6 +420,7 @@ footer {
     justify-content: center;
     align-items: center;
     border-radius: 50%;
+    visibility: hidden;
 }
 
 .back-to-top img {
